@@ -1,0 +1,488 @@
+{
+  "halo": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Halo! Aku Salma!",
+    "detik": 2.1
+  },
+  "sapa": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Hai! Aku Rafi!",
+    "detik": 1.88
+  },
+  "pesawat": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Wah! Lihat! Ada pesawat emas!",
+    "detik": 3.38
+  },
+  "surat": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Ada surat di sayapnya! Kalau sudah besar, kamu mau jadi apa?",
+    "detik": 4.69
+  },
+  "peta": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Yuk, pilih tempat!",
+    "detik": 1.32
+  },
+  "misi": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Empat tempat sudah kita kunjungi! Sekarang, kita dengarkan pesan rahasia!",
+    "detik": 5.39
+  },
+  "lukis": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Yuk, warnai bunganya!",
+    "detik": 1.92
+  },
+  "lukis-ok": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Wah! Cantik sekali bungamu! Sekarang, ikuti aku, ya!",
+    "detik": 4.74
+  },
+  "wortel": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Yuk, masukkan wortel!",
+    "detik": 1.85
+  },
+  "kentang": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Sekarang, masukkan kentang!",
+    "detik": 1.94
+  },
+  "brokoli": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Terakhir, masukkan brokoli!",
+    "detik": 2.06
+  },
+  "aduk": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Ayo, kita aduk!",
+    "detik": 1.65
+  },
+  "masak-ok": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Wah, harum sekali! Sup kita siap! Yuk, ikuti aku!",
+    "detik": 4.74
+  },
+  "kamera": {
+    "tokoh": "Mira",
+    "bahasa": "id",
+    "teks": "Wah! Ada kupu-kupu! Yuk, kita foto!",
+    "detik": 3.88
+  },
+  "bunga": {
+    "tokoh": "Mira",
+    "bahasa": "id",
+    "teks": "Sekarang, coba potret bunganya!",
+    "detik": 2.45
+  },
+  "burung": {
+    "tokoh": "Mira",
+    "bahasa": "id",
+    "teks": "Lihat ke atas! Ada burung biru!",
+    "detik": 3.14
+  },
+  "foto-ok": {
+    "tokoh": "Mira",
+    "bahasa": "id",
+    "teks": "Asyik! Tiga foto sudah terkumpul! Yuk, tirukan ucapanku!",
+    "detik": 5.01
+  },
+  "tanam": {
+    "tokoh": "Ali",
+    "bahasa": "id",
+    "teks": "Halo, aku Ali! Ayo, kita tanam benih wortel!",
+    "detik": 4.57
+  },
+  "siram": {
+    "tokoh": "Ali",
+    "bahasa": "id",
+    "teks": "Yuk, siram tunasnya!",
+    "detik": 2.04
+  },
+  "panen": {
+    "tokoh": "Ali",
+    "bahasa": "id",
+    "teks": "Lihat! Wortelnya sudah besar! Ayo, kita panen!",
+    "detik": 4.61
+  },
+  "kebun-ok": {
+    "tokoh": "Ali",
+    "bahasa": "id",
+    "teks": "Hore! Wortelnya bisa kita kirim ke dapur Rafi!",
+    "detik": 4.08
+  },
+  "radio": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Dengarkan baik-baik, ya! Pilih gambar yang cocok!",
+    "detik": 3.63
+  },
+  "mira": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Baca surat ini, yuk! Cita-cita Mira apa, ya?",
+    "detik": 3.33
+  },
+  "ali": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Kalau Ali, ingin jadi apa?",
+    "detik": 1.98
+  },
+  "tanya": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Coba tanya Salma! Dengarkan dulu, lalu tirukan!",
+    "detik": 3.78
+  },
+  "tukar": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Sekarang, coba tanya Rafi!",
+    "detik": 2.25
+  },
+  "teman": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Yuk, wawancarai dua temanmu! Catat cita-cita mereka, ya!",
+    "detik": 4.37
+  },
+  "susun": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Susun kata-katanya, yuk! Mulai dari kanan!",
+    "detik": 3.66
+  },
+  "baca": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Hebat! Yuk, kita baca bersama!",
+    "detik": 2.88
+  },
+  "tulis": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Sudah siap menulis? Tulis dari kanan ke kiri, ya!",
+    "detik": 3.64
+  },
+  "buku": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Sekarang, giliranmu! Ayo, buat buku impianmu!",
+    "detik": 4.2
+  },
+  "tebak": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Tunjukkan gambar petunjuknya! Siapa yang bisa menebak?",
+    "detik": 3.93
+  },
+  "festival": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Hore! Buku impianmu sudah siap! Yuk, ceritakan kepada temanmu!",
+    "detik": 5.38
+  },
+  "terbang": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Tiga! Dua! Satu! Terbang!",
+    "detik": 3.64
+  },
+  "akhir": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Hebat sekali! Minggu ini, apa yang ingin kamu coba?",
+    "detik": 4.05
+  },
+  "benar": {
+    "tokoh": "Mira",
+    "bahasa": "id",
+    "teks": "Benar sekali!",
+    "detik": 1.35
+  },
+  "hebat": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Kamu hebat!",
+    "detik": 1.08
+  },
+  "lagi": {
+    "tokoh": "Ali",
+    "bahasa": "id",
+    "teks": "Hampir! Yuk, coba lagi!",
+    "detik": 2.86
+  },
+  "ulang": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Dengarkan sekali lagi, ya!",
+    "detik": 2.06
+  },
+  "fokus": {
+    "tokoh": "Mira",
+    "bahasa": "id",
+    "teks": "Geser bingkainya sedikit lagi!",
+    "detik": 2.29
+  },
+  "mandiri": {
+    "tokoh": "Ali",
+    "bahasa": "id",
+    "teks": "Sekarang, coba sendiri, ya!",
+    "detik": 2.29
+  },
+  "cerita": {
+    "tokoh": "Rafi",
+    "bahasa": "id",
+    "teks": "Bacakan cita-citamu dengan suara lantang!",
+    "detik": 2.83
+  },
+  "huruf": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Perhatikan titik dan sambungan hurufnya, ya!",
+    "detik": 2.98
+  },
+  "cocok": {
+    "tokoh": "Ali",
+    "bahasa": "id",
+    "teks": "Pasangkan benda dengan pemiliknya!",
+    "detik": 2.45
+  },
+  "rahasia": {
+    "tokoh": "Salma",
+    "bahasa": "id",
+    "teks": "Ada empat petunjuk di sini! Coba temukan pasangannya!",
+    "detik": 4.06
+  },
+  "kata-00": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "رَسَّامٌ",
+    "detik": 0.92
+  },
+  "akhir-00": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "رَسَّامًا",
+    "detik": 1.01
+  },
+  "ingin-00": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "أُرِيدُ أَنْ أَكُونَ رَسَّامًا.",
+    "detik": 2.38
+  },
+  "kata-10": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "طَبَّاخٌ",
+    "detik": 0.91
+  },
+  "akhir-10": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "طَبَّاخًا",
+    "detik": 1.02
+  },
+  "ingin-10": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "أُرِيدُ أَنْ أَكُونَ طَبَّاخًا.",
+    "detik": 2.06
+  },
+  "kata-20": {
+    "tokoh": "Ali",
+    "bahasa": "ar",
+    "teks": "مُصَوِّرٌ",
+    "detik": 1.19
+  },
+  "akhir-20": {
+    "tokoh": "Ali",
+    "bahasa": "ar",
+    "teks": "مُصَوِّرًا",
+    "detik": 1.21
+  },
+  "ingin-20": {
+    "tokoh": "Ali",
+    "bahasa": "ar",
+    "teks": "أُرِيدُ أَنْ أَكُونَ مُصَوِّرًا.",
+    "detik": 2.89
+  },
+  "kata-30": {
+    "tokoh": "Ali",
+    "bahasa": "ar",
+    "teks": "فَلَّاحٌ",
+    "detik": 1.06
+  },
+  "akhir-30": {
+    "tokoh": "Ali",
+    "bahasa": "ar",
+    "teks": "فَلَّاحًا",
+    "detik": 1.15
+  },
+  "ingin-30": {
+    "tokoh": "Ali",
+    "bahasa": "ar",
+    "teks": "أُرِيدُ أَنْ أَكُونَ فَلَّاحًا.",
+    "detik": 2.11
+  },
+  "kata-01": {
+    "tokoh": "Salma",
+    "bahasa": "ar",
+    "teks": "رَسَّامَةٌ",
+    "detik": 1.13
+  },
+  "akhir-01": {
+    "tokoh": "Salma",
+    "bahasa": "ar",
+    "teks": "رَسَّامَةً",
+    "detik": 1.16
+  },
+  "ingin-01": {
+    "tokoh": "Salma",
+    "bahasa": "ar",
+    "teks": "أُرِيدُ أَنْ أَكُونَ رَسَّامَةً.",
+    "detik": 2.56
+  },
+  "kata-11": {
+    "tokoh": "Salma",
+    "bahasa": "ar",
+    "teks": "طَبَّاخَةٌ",
+    "detik": 0.97
+  },
+  "akhir-11": {
+    "tokoh": "Salma",
+    "bahasa": "ar",
+    "teks": "طَبَّاخَةً",
+    "detik": 1.25
+  },
+  "ingin-11": {
+    "tokoh": "Salma",
+    "bahasa": "ar",
+    "teks": "أُرِيدُ أَنْ أَكُونَ طَبَّاخَةً.",
+    "detik": 2.44
+  },
+  "kata-21": {
+    "tokoh": "Mira",
+    "bahasa": "ar",
+    "teks": "مُصَوِّرَةٌ",
+    "detik": 1.85
+  },
+  "akhir-21": {
+    "tokoh": "Mira",
+    "bahasa": "ar",
+    "teks": "مُصَوِّرَةً",
+    "detik": 1.75
+  },
+  "ingin-21": {
+    "tokoh": "Mira",
+    "bahasa": "ar",
+    "teks": "أُرِيدُ أَنْ أَكُونَ مُصَوِّرَةً.",
+    "detik": 2.17
+  },
+  "kata-31": {
+    "tokoh": "Mira",
+    "bahasa": "ar",
+    "teks": "فَلَّاحَةٌ",
+    "detik": 1.0
+  },
+  "akhir-31": {
+    "tokoh": "Mira",
+    "bahasa": "ar",
+    "teks": "فَلَّاحَةً",
+    "detik": 1.26
+  },
+  "ingin-31": {
+    "tokoh": "Mira",
+    "bahasa": "ar",
+    "teks": "أُرِيدُ أَنْ أَكُونَ فَلَّاحَةً.",
+    "detik": 1.9
+  },
+  "suka-0": {
+    "tokoh": "Salma",
+    "bahasa": "ar",
+    "teks": "أُحِبُّ الرَّسْمَ.",
+    "detik": 1.3
+  },
+  "suka-1": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "أُحِبُّ الطَّبْخَ.",
+    "detik": 2.13
+  },
+  "suka-2": {
+    "tokoh": "Mira",
+    "bahasa": "ar",
+    "teks": "أُحِبُّ التَّصْوِيرَ.",
+    "detik": 1.52
+  },
+  "suka-3": {
+    "tokoh": "Ali",
+    "bahasa": "ar",
+    "teks": "أُحِبُّ الزِّرَاعَةَ.",
+    "detik": 2.01
+  },
+  "tanya-1": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "مَا حُلْمُكِ؟",
+    "detik": 1.58
+  },
+  "tanya-0": {
+    "tokoh": "Salma",
+    "bahasa": "ar",
+    "teks": "مَا حُلْمُكَ؟",
+    "detik": 1.47
+  },
+  "bagian-0": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "أُرِيدُ",
+    "detik": 1.15
+  },
+  "bagian-1": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "أَنْ",
+    "detik": 0.83
+  },
+  "bagian-2": {
+    "tokoh": "Rafi",
+    "bahasa": "ar",
+    "teks": "أَكُونَ",
+    "detik": 1.28
+  },
+  "nama-mira": {
+    "tokoh": "Mira",
+    "bahasa": "ar",
+    "teks": "أَنَا مِيرَا.",
+    "detik": 1.25
+  },
+  "nama-ali": {
+    "tokoh": "Ali",
+    "bahasa": "ar",
+    "teks": "أَنَا عَلِيٌّ.",
+    "detik": 1.17
+  },
+  "pujian": {
+    "tokoh": "Salma",
+    "bahasa": "ar",
+    "teks": "مُمْتَازٌ!",
+    "detik": 0.99
+  }
+}

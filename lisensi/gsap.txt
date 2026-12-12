@@ -1,0 +1,3 @@
+GSAP 3.13.0
+GreenSock / Webflow
+https://gsap.com/standard-license/

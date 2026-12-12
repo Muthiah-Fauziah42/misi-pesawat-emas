@@ -1,0 +1,23 @@
+{
+  "name": "misi-pesawat-emas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build && node paket.mjs",
+    "dev": "vite build && vite build --watch",
+    "preview": "vite preview --outDir dist"
+  },
+  "dependencies": {
+    "@fontsource-variable/fredoka": "^5.3.1",
+    "@fontsource-variable/noto-naskh-arabic": "^5.3.1",
+    "@fontsource-variable/nunito": "^5.3.1",
+    "gsap": "3.13.0",
+    "howler": "2.2.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "vite": "6.4.3"
+  }
+}

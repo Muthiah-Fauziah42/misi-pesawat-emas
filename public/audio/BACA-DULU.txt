@@ -1,0 +1,31 @@
+MISI PESAWAT EMAS  •  AUDIO PERMAINAN
+Bahasa Arab kelas 3 SD/MI
+
+Mulai dari beranda dengan musik beranda.mp3. Putar halo.mp3, sapa.mp3, pesawat.mp3, lalu surat.mp3 secara berurutan. Sisipkan efek pesawat.mp3 dari folder efek saat pesawat emas muncul. Berkas dengan nama sama di folder berbeda memiliki fungsi berbeda.
+
+Folder musik memuat 12 komposisi instrumental. Setiap lagu memuat 16 birama. Ulangi setiap lagu sampai pemain berpindah tempat.
+Folder suara memuat 45 dialog Indonesia dan 36 contoh ujaran Arab dalam format MP3.
+Folder efek memuat 26 efek interaksi dan suasana.
+Dialog.csv memuat nama, tokoh, bahasa, naskah, dan durasi setiap ujaran.
+Daftar-audio.csv memuat semua trek, durasi, dan fungsi.
+Panduan-adegan.csv memasangkan nama berkas dengan layar dan tindakan pemain.
+
+PENGATURAN
+Gunakan volume awal musik 38%, efek 60%, dan ujaran 100%. Saat tokoh berbicara, turunkan musik ke sekitar 5,5%. Hindari dialog yang saling menimpa. Di permainan, ketuk tombol pengeras suara untuk mengatur volume atau mendengar setiap berkas. Gunakan huruf Arab dan tanda baca di Dialog.csv sebagai acuan, terpisah dari piksel teks pada ilustrasi.
+
+LATIHAN MENYIMAK
+Putar setiap kalimat dua kali dengan jeda lima detik. Jangan tampilkan teks kalimat atau terjemahannya sebelum anak memilih.
+Latihan halaman 7 memakai ingin-10, ingin-01, dan ingin-31. Jawaban berturut-turut C, A, dan B.
+Evaluasi halaman 15 memakai ingin-30 dan ingin-21. Jawaban A dan B.
+Kode profesi pada nama berkas memakai dua angka. Angka pertama menunjukkan pelukis (0), koki (1), fotografer (2), atau petani (3). Angka kedua menunjukkan bentuk laki-laki (0) atau perempuan (1). Berkas kata memuat kosakata, akhir memuat kata terakhir kalimat, dan ingin memuat kalimat lengkap.
+Berkas tanya-0 menyapa teman laki-laki dengan bunyi akhir ka. Berkas tanya-1 menyapa teman perempuan dengan bunyi akhir ki.
+
+CATATAN PRODUKSI
+Suara Salma, Rafi, Mira, dan Ali menggunakan sintesis neural dengan tinggi nada, warna suara, jeda, tempo dan lengkung intonasi yang berbeda. Tidak ada rekaman anak asli atau kloning suara anak. Ali memiliki karakter suara lebih rendah. Hasilnya tetap bisa terdengar sintetis. Pengenalan ujaran otomatis tidak dapat menilai seluruh harakat, makhraj dan panjang vokal. Mintalah guru bahasa Arab menilai pelafalan sebelum pemakaian resmi di kelas, khususnya empat kalimat kegemaran di berkas suka-0 sampai suka-3, bunyi tasydid, dan akhiran.
+Semua trek bekerja dari berkas lokal, tanpa API suara saat permainan berlangsung.
+
+KREDIT DAN PENGGUNAAN
+Naskah mengikuti tema dan latihan Impianku, Bahasa Arab MI kelas III, serta dialog permainan tambahan. Musik dan efek merupakan aransemen dan rancangan bunyi baru untuk Misi Pesawat Emas. Musik menggunakan FluidSynth dengan instrumen TimGM6mb oleh Tim Brechbill dan David Bolton. Paket hanya memuat hasil render musik.
+Teknologi suara menggunakan Piper. Model id_ID-news_tts-medium menggunakan data Indonesian Speech Corpus for TTS, S. Sakti dan tim. Sumber https://github.com/s-sakti/data_indsp_news_tts dan https://huggingface.co/rhasspy/piper-voices/tree/main/id/id_ID/news_tts/medium . Kartu model mencantumkan CC BY-NC-SA 4.0 untuk dataset https://creativecommons.org/licenses/by-nc-sa/4.0/ .
+Model ar_JO-clartts-medium menggunakan ClArTTS, https://www.clartts.com/ dan https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/clartts/medium . Kartu model mencantumkan CC BY 4.0 untuk dataset https://creativecommons.org/licenses/by/4.0/ .
+Produksi memakai penyesuaian fonem, nada, tempo, artikulasi, dinamika serta konversi MP3. Paket tidak menyertakan model atau dataset. Paket ini disiapkan untuk uji pembelajaran nonkomersial. Periksa ketentuan sumber sebelum distribusi komersial.
